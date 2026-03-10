@@ -705,4 +705,13 @@ const Payments = () => {
                 >
                   → Go to Records to complete parking sessions
                 </a>
-  
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
+
+export default Payments;
